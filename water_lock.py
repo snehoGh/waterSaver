@@ -1,14 +1,24 @@
 import csv
 import random
+import sys
 from datetime import datetime
 
 LOG_FILE = "/tmp/water_log.csv"
 
-a = random.randint(1, 20)
-b = random.randint(1, 20)
+level = sys.argv[1] if len(sys.argv) > 1 else "easy"
+
+if level == "hard":
+    max_num = 100
+elif level == "medium":
+    max_num = 50
+else:
+    max_num = 20
+
+a = random.randint(1, max_num)
+b = random.randint(1, max_num)
 answer = a + b
 
-print("Drink some water! Solve this to unlock your terminal:")
+print(f"Drink some water! ({level}) Solve this to unlock your terminal:")
 while True:
     try:
         user_input = input(f"{a} + {b} = ").strip()
@@ -24,4 +34,3 @@ while True:
         break
     else:
         print("Try again.")
-
