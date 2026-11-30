@@ -55,7 +55,7 @@ cat /tmp/water_log.csv
 - [ ] Cross-platform desktop notifications
 
 ## Demo
-
+[waterSaver Demo Walkthrough](https://app.screencastify.com/watch/kbnEKo2ohBpykcnknwwr)
 
 ## Author
 Sneho Ghosh, https://github.com/snehoGh
