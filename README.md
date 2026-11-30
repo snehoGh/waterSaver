@@ -1,4 +1,4 @@
-# HydroLock Terminal Reminder
+# WaterSavet\r Terminal Reminder
 A command-line tool written in Python and Bash that locks your terminal at set intervals and forces you to solve a math problem before returning your command prompt
 
 ## The Problem
@@ -14,8 +14,8 @@ I often get focused on my work and forget to stay hydrated. Current notification
 
 ## Tech Stack
 * **Languages:** Python, Bash
-* **Python Libraries:** `random`, `sys`, `time`, `datetime` 
-* **External Tools:** Unix `read`, `date`
+* **Python Libraries:** `csv`, `random`, `datetime` (Python standard library)
+* **External Tools & Storage:** Unix `sleep`, local CSV log (`/tmp/water_log.csv`)
 
 ## Setup 
 1. Clone the repository:
@@ -33,6 +33,12 @@ Test the math puzzle lock manually in your terminal
 ```bash
 python3 water_lock.py
 ```
+Example input and output:
+Drink some water! Solve this to unlock your terminal:
+12 + 7 = 15
+Try again.
+12 + 7 = 19
+Unlocked!
 
 Start the background daemon loop to trigger locks automatically on a timer
 ```bash
@@ -44,9 +50,13 @@ cat /tmp/water_log.csv
 ```
 
 ## Roadmap
-- Add customizable difficulty settings
-- Build a weekly statistics command to view hydration streaks
-- Cross-platform desktop notifications
+[x] Add custom interval argument support in Bash (./water_daemon.sh <seconds>)
+[ ] Add configurable difficulty settings
+[ ] Build a weekly statistics command to view hydration streaks
+[ ] Cross-platform desktop notifications
+
+## Demo
+
 
 ## Author
 Sneho Ghosh, https://github.com/snehoGh
