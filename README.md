@@ -1,4 +1,4 @@
-# WaterSavet\r Terminal Reminder
+# WaterSaver Terminal Reminder
 A command-line tool written in Python and Bash that locks your terminal at set intervals and forces you to solve a math problem before returning your command prompt
 
 ## The Problem
@@ -50,10 +50,9 @@ cat /tmp/water_log.csv
 ```
 
 ## Roadmap
-[x] Add custom interval argument support in Bash (./water_daemon.sh <seconds>)
-[ ] Add configurable difficulty settings
-[ ] Build a weekly statistics command to view hydration streaks
-[ ] Cross-platform desktop notifications
+- [x] Add customizable difficulty settings (`easy`, `medium`, `hard`)
+- [ ] Build a weekly statistics command to view hydration streaks
+- [ ] Cross-platform desktop notifications
 
 ## Demo
 
