@@ -4,16 +4,20 @@ import sys
 from datetime import datetime
 
 LOG_FILE = "/tmp/water_log.csv"
+LEVEL_MAX = {
+    "easy": 20,
+    "medium": 50,
+    "hard": 100,
+}
 
-level = sys.argv[1] if len(sys.argv) > 1 else "easy"
-
-if level == "hard":
-    max_num = 100
-elif level == "medium":
-    max_num = 50
+raw_level = sys.argv[1].lower() if len(sys.argv) > 1 else "easy"
+if raw_level not in LEVEL_MAX:
+    print(f"Unknown difficulty '{raw_level}'. Using 'easy' instead.")
+    level = "easy"
 else:
-    max_num = 20
+    level = raw_level
 
+max_num = LEVEL_MAX[level]
 a = random.randint(1, max_num)
 b = random.randint(1, max_num)
 answer = a + b
